@@ -1,0 +1,26 @@
+{
+  "name": "anti-replay-liveness-token",
+  "version": "0.1.0",
+  "description": "Issue and verify short-lived HMAC-signed tokens that bind a liveness or selfie capture to a session, with nonce replay protection.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "live-token": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "liveness-detection",
+    "anti-spoofing",
+    "replay-attack",
+    "hmac",
+    "session-token",
+    "kyc",
+    "ekyc"
+  ],
+  "license": "MIT"
+}
